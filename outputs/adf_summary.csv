@@ -1,0 +1,7 @@
+series,n_obs,adf_statistic,p_value,stationary_at_5pct
+Raw Price Index (All Classes),142,-1.3741,0.837,No
+Raw 1M HIBOR (%),142,-1.7963,0.6612,No
+Raw Effective H-Plan Rate (%),142,-2.1402,0.5181,No
+Monthly Log Price Return (%),141,-3.9784,0.0124,Yes
+First-Differenced 1M HIBOR (pp),141,-4.8763,0.01,Yes
+First-Differenced Effective Rate (pp),141,-4.4886,0.01,Yes

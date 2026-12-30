@@ -1,0 +1,14 @@
+---
+title: "Hong Kong Property Market & HIBOR Transmission Analysis (2015-2026)"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = FALSE, message = FALSE, warning = FALSE)
+library(readr)
+library(dplyr)
+library(knitr)
+
+kpis <- read_csv("../outputs/segment_summary_kpis.csv", show_col_types = FALSE)
+adf  <- read_csv("../outputs/adf_summary.csv", show_col_types = FALSE)
+lags <- read_csv("../outputs/lag_regression_results.csv", show_col_types = FALSE)

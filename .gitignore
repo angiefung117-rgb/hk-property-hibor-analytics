@@ -1,0 +1,15 @@
+# Python virtual environments & cache
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# R session files
+.Rhistory
+.RData
+.Rproj.user/
+
+# Excel / Office lock files & OS metadata
+~$*
+.DS_Store
+Thumbs.db
